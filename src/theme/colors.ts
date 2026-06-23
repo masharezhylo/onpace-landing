@@ -1,0 +1,26 @@
+export const colors = {
+  navy: '#0B1B3A',
+  navyDeep: '#06122A',
+  blue: '#1E5BFF',
+  blueSoft: '#3B7BFF',
+  aqua: '#3DD9D6',
+  aquaSoft: '#A6F0EE',
+  neon: '#7CFFC4',
+  white: '#FFFFFF',
+  bg: '#F5F8FF',
+  card: '#FFFFFF',
+  text: '#0B1B3A',
+  textMuted: '#5B6B8C',
+  textSubtle: '#8A98B8',
+  border: '#E3E9F5',
+  success: '#22C55E',
+  warning: '#F59E0B',
+  danger: '#EF4444',
+  pending: '#94A3B8',
+  gradientStart: '#0B1B3A',
+  gradientEnd: '#1E5BFF',
+  gradientAquaStart: '#1E5BFF',
+  gradientAquaEnd: '#3DD9D6',
+};
+
+export type ColorName = keyof typeof colors;
